@@ -7,7 +7,7 @@ export function SignInButton() {
     <button
       type="button"
       onClick={() => signInWithGoogle()}
-      className="h-9 w-19 rounded-md border border-link-blue text-[15px] font-extrabold text-link-blue hover:text-link-blue-hover hover:border-link-blue-hover"
+      className="h-8 w-16 rounded-md border border-link-blue text-[13px] font-extrabold text-link-blue hover:text-link-blue-hover hover:border-link-blue-hover md:h-9 md:w-19 md:text-[15px]"
     >
       Sign in
     </button>

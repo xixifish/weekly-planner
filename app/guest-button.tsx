@@ -22,7 +22,7 @@ export function GuestButton() {
     <button
       type="button"
       onClick={handleClick}
-      className="h-9 rounded-md bg-logo-blue px-3.5 text-[15px] font-extrabold text-white transition hover:bg-selected-blue"
+      className="h-8 whitespace-nowrap rounded-md bg-logo-blue px-2.5 text-[13px] font-extrabold text-white transition hover:bg-selected-blue md:h-9 md:px-3.5 md:text-[15px]"
     >
       Try as guest
     </button>
